@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Borang Permohonan Bantuan</title>
-    <link rel="stylesheet" href="https://jsdelivr.net">
+    <link href="https://jsdelivr.net" rel="stylesheet">
 </head>
 <body class="bg-light">
     <div class="container py-5">
