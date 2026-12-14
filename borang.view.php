@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Borang Permohonan Bantuan</title>
-    <link href="https://jsdelivr.net" rel="stylesheet">
+    <link href="https://jsdelivr.net[BUANG_JARAK]/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body class="bg-light">
     <div class="container py-5">
@@ -31,7 +31,7 @@
                             <!-- Nama Penuh -->
                             <div class="mb-3">
                                 <label for="nama" class="form-label fw-semibold">Nama Penuh <span class="text-danger">*</span></label>
-                                <input type="text" class="form-control <?php echo isset($errors['nama']) ? 'is-invalid' : ''; ?>" id="nama" name="nama" value="<?php echo htmlspecialchars($nama); ?>">
+                                <input type="text" class="form-control <?php echo isset($errors['nama']) ? 'is-invalid' : ''; ?>" id="nama" name="nama" value="<?php echo htmlspecialchars($nama ?? ''); ?>">
                                 <?php if (isset($errors['nama'])): ?>
                                     <div class="invalid-feedback"><?php echo $errors['nama']; ?></div>
                                 <?php endif; ?>
@@ -41,7 +41,7 @@
                             <div class="row">
                                 <div class="col-md-6 mb-3">
                                     <label for="nokp" class="form-label fw-semibold">Nombor Kad Pengenalan <span class="text-danger">*</span></label>
-                                    <input type="text" class="form-control <?php echo isset($errors['nokp']) ? 'is-invalid' : ''; ?>" id="nokp" name="nokp" value="<?php echo htmlspecialchars($nokp); ?>">
+                                    <input type="text" class="form-control <?php echo isset($errors['nokp']) ? 'is-invalid' : ''; ?>" id="nokp" name="nokp" value="<?php echo htmlspecialchars($nokp ?? ''); ?>">
                                     <?php if (isset($errors['nokp'])): ?>
                                         <div class="invalid-feedback"><?php echo $errors['nokp']; ?></div>
                                     <?php endif; ?>
@@ -49,7 +49,7 @@
 
                                 <div class="col-md-6 mb-3">
                                     <label for="notel" class="form-label fw-semibold">Nombor Telefon <span class="text-danger">*</span></label>
-                                    <input type="text" class="form-control <?php echo isset($errors['notel']) ? 'is-invalid' : ''; ?>" id="notel" name="notel" value="<?php echo htmlspecialchars($notel); ?>">
+                                    <input type="text" class="form-control <?php echo isset($errors['notel']) ? 'is-invalid' : ''; ?>" id="notel" name="notel" value="<?php echo htmlspecialchars($notel ?? ''); ?>">
                                     <?php if (isset($errors['notel'])): ?>
                                         <div class="invalid-feedback"><?php echo $errors['notel']; ?></div>
                                     <?php endif; ?>
@@ -60,7 +60,7 @@
                             <div class="row">
                                 <div class="col-md-6 mb-3">
                                     <label for="emel" class="form-label fw-semibold">E-mel <span class="text-danger">*</span></label>
-                                    <input type="email" class="form-control <?php echo isset($errors['emel']) ? 'is-invalid' : ''; ?>" id="emel" name="emel" value="<?php echo htmlspecialchars($emel); ?>">
+                                    <input type="email" class="form-control <?php echo isset($errors['emel']) ? 'is-invalid' : ''; ?>" id="emel" name="emel" value="<?php echo htmlspecialchars($emel ?? ''); ?>">
                                     <?php if (isset($errors['emel'])): ?>
                                         <div class="invalid-feedback"><?php echo $errors['emel']; ?></div>
                                     <?php endif; ?>
@@ -68,7 +68,7 @@
 
                                 <div class="col-md-6 mb-3">
                                     <label for="pendapatan" class="form-label fw-semibold">Pendapatan Isi Rumah (RM) <span class="text-danger">*</span></label>
-                                    <input type="text" class="form-control <?php echo isset($errors['pendapatan']) ? 'is-invalid' : ''; ?>" id="pendapatan" name="pendapatan" value="<?php echo htmlspecialchars($pendapatan); ?>">
+                                    <input type="text" class="form-control <?php echo isset($errors['pendapatan']) ? 'is-invalid' : ''; ?>" id="pendapatan" name="pendapatan" value="<?php echo htmlspecialchars($pendapatan ?? ''); ?>">
                                     <?php if (isset($errors['pendapatan'])): ?>
                                         <div class="invalid-feedback"><?php echo $errors['pendapatan']; ?></div>
                                     <?php endif; ?>
@@ -78,7 +78,7 @@
                             <!-- Alamat Rumah -->
                             <div class="mb-4">
                                 <label for="alamat" class="form-label fw-semibold">Alamat Rumah <span class="text-danger">*</span></label>
-                                <textarea class="form-control <?php echo isset($errors['alamat']) ? 'is-invalid' : ''; ?>" id="alamat" name="alamat" rows="3"><?php echo htmlspecialchars($alamat); ?></textarea>
+                                <textarea class="form-control <?php echo isset($errors['alamat']) ? 'is-invalid' : ''; ?>" id="alamat" name="alamat" rows="3"><?php echo htmlspecialchars($alamat ?? ''); ?></textarea>
                                 <?php if (isset($errors['alamat'])): ?>
                                     <div class="invalid-feedback"><?php echo $errors['alamat']; ?></div>
                                 <?php endif; ?>
